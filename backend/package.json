@@ -2,11 +2,30 @@
   "name": "backend",
   "version": "1.0.0",
   "main": "index.js",
+  "module": "ESNext",
+  "strict": true,
+  "target": "ES2022",
+  "moduleResolution": "Bundler",
   "scripts": {
+    "start": "nodemon server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "@hono/node-server": "^1.19.8",
+    "@prisma/adapter-pg": "^7.2.0",
+    "@prisma/client": "^7.2.0",
+    "better-auth": "^1.4.10",
+    "dotenv": "^17.2.3",
+    "hono": "^4.11.3",
+    "prisma": "^7.2.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
 }
